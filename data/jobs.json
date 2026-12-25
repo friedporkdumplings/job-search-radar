@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-25T01:23:12.614Z",
-  "count": 902,
-  "rawCount": 10927,
+  "generatedAt": "2026-12-25T10:29:58.644Z",
+  "count": 864,
+  "rawCount": 10560,
   "sourceCount": 79,
   "directSourceCount": 67,
   "communityFeedCount": 12,
   "successfulSources": 75,
   "failedSources": 4,
-  "salaryKnownCount": 80,
+  "salaryKnownCount": 76,
   "sourceHealth": [
     {
       "company": "1Password",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 61,
-      "ms": 42
+      "ms": 46
     },
     {
       "company": "Affirm",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 202,
-      "ms": 207
+      "ms": 331
     },
     {
       "company": "Airbnb",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 198,
-      "ms": 162
+      "ms": 208
     },
     {
       "company": "Airtable",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 10,
-      "ms": 59
+      "ms": 80
     },
     {
       "company": "Airwallex",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 526,
-      "ms": 171
+      "ms": 265
     },
     {
       "company": "Anthropic",
@@ -50,28 +50,28 @@
       "status": "error",
       "fetched": 0,
       "error": "404 Not Found: https://api.ashbyhq.com/posting-api/job-board/anthropic",
-      "ms": 2132
+      "ms": 2237
     },
     {
       "company": "ApplyGuy — 2027 Product Internships",
       "ats": "Community JSON",
       "status": "ok",
       "fetched": 0,
-      "ms": 6
+      "ms": 202
     },
     {
       "company": "BlackRock",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 29,
-      "ms": 62502
+      "fetched": 24,
+      "ms": 63178
     },
     {
       "company": "Bristol Myers Squibb",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 55714
+      "ms": 54449
     },
     {
       "company": "Bumble",
@@ -79,84 +79,84 @@
       "status": "error",
       "fetched": 0,
       "error": "404 Not Found: https://api.lever.co/v0/postings/bumbleinc?mode=json",
-      "ms": 5059
+      "ms": 3133
     },
     {
       "company": "Capital One",
       "ats": "Workday",
       "status": "ok",
       "fetched": 44,
-      "ms": 18303
+      "ms": 10003
     },
     {
       "company": "Chime",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 75,
-      "ms": 96
+      "ms": 196
     },
     {
       "company": "Citi",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 41,
-      "ms": 77133
+      "fetched": 17,
+      "ms": 66821
     },
     {
       "company": "Cloudflare",
       "ats": "Greenhouse",
       "status": "ok",
-      "fetched": 543,
-      "ms": 517
+      "fetched": 542,
+      "ms": 659
     },
     {
       "company": "Cohere",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 141,
-      "ms": 71
+      "ms": 108
     },
     {
       "company": "Comcast",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 28,
-      "ms": 54414
+      "fetched": 37,
+      "ms": 63471
     },
     {
       "company": "Crusoe",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 243,
-      "ms": 89
+      "ms": 121
     },
     {
       "company": "CVS Health",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 23,
-      "ms": 57965
+      "fetched": 7,
+      "ms": 58244
     },
     {
       "company": "Databricks",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 719,
-      "ms": 577
+      "ms": 894
     },
     {
       "company": "Datadog",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 375,
-      "ms": 323
+      "ms": 267
     },
     {
       "company": "Decagon",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 87,
-      "ms": 105
+      "ms": 53
     },
     {
       "company": "Deel",
@@ -164,119 +164,119 @@
       "status": "error",
       "fetched": 0,
       "error": "404 Not Found: https://api.ashbyhq.com/posting-api/job-board/deel",
-      "ms": 2173
+      "ms": 2158
     },
     {
       "company": "Discord",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 27,
-      "ms": 162
+      "ms": 147
     },
     {
       "company": "Disney",
       "ats": "Workday",
       "status": "ok",
       "fetched": 1,
-      "ms": 40608
+      "ms": 54744
     },
     {
       "company": "Duolingo",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 61,
-      "ms": 65
+      "ms": 284
     },
     {
       "company": "Fidelity International",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 18,
-      "ms": 85904
+      "fetched": 9,
+      "ms": 99028
     },
     {
       "company": "Figma",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 152,
-      "ms": 160
+      "ms": 263
     },
     {
       "company": "GitLab",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 246,
-      "ms": 222
+      "ms": 297
     },
     {
       "company": "Gopuff",
       "ats": "Lever",
       "status": "ok",
       "fetched": 759,
-      "ms": 616
+      "ms": 533
     },
     {
       "company": "Harvey",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 329,
-      "ms": 101
+      "ms": 123
     },
     {
       "company": "Instacart",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 67,
-      "ms": 67
+      "ms": 92
     },
     {
       "company": "Jobright — Business Analyst Internships",
       "ats": "Community Feed",
       "status": "ok",
       "fetched": 51,
-      "ms": 51
+      "ms": 155
     },
     {
       "company": "Jobright — Business Analyst New Grad",
       "ats": "Community Feed",
       "status": "ok",
-      "fetched": 42,
-      "ms": 7
+      "fetched": 38,
+      "ms": 4
     },
     {
       "company": "Jobright — Consultant Internships",
       "ats": "Community Feed",
       "status": "ok",
-      "fetched": 67,
-      "ms": 43
+      "fetched": 60,
+      "ms": 122
     },
     {
       "company": "Jobright — Consultant New Grad",
       "ats": "Community Feed",
       "status": "ok",
-      "fetched": 315,
-      "ms": 40
+      "fetched": 311,
+      "ms": 6
     },
     {
       "company": "Jobright — Data Analysis New Grad",
       "ats": "Community Feed",
       "status": "ok",
-      "fetched": 258,
-      "ms": 42
+      "fetched": 248,
+      "ms": 4
     },
     {
       "company": "Jobright — Marketing New Grad",
       "ats": "Community Feed",
       "status": "ok",
-      "fetched": 1040,
-      "ms": 50
+      "fetched": 864,
+      "ms": 12
     },
     {
       "company": "Jobright — Product Management Internships",
       "ats": "Community Feed",
       "status": "ok",
       "fetched": 100,
-      "ms": 4
+      "ms": 64
     },
     {
       "company": "Jobright — Product Management New Grad",
@@ -289,99 +289,99 @@
       "company": "Johnson & Johnson",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 37,
-      "ms": 53333
+      "fetched": 0,
+      "ms": 54423
     },
     {
       "company": "Linear",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 30,
-      "ms": 18
+      "ms": 110
     },
     {
       "company": "Mastercard",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 10,
-      "ms": 60919
+      "fetched": 12,
+      "ms": 60113
     },
     {
       "company": "Medtronic",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 0,
-      "ms": 54876
+      "fetched": 13,
+      "ms": 64600
     },
     {
       "company": "Mercury",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 0,
-      "ms": 11
+      "ms": 82
     },
     {
       "company": "Morgan Stanley",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 46,
-      "ms": 70506
+      "fetched": 2,
+      "ms": 55908
     },
     {
       "company": "Nike",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 21,
-      "ms": 51920
+      "fetched": 7,
+      "ms": 51997
     },
     {
       "company": "Notion",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 174,
-      "ms": 283
+      "ms": 164
     },
     {
       "company": "OpenAI",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 878,
-      "ms": 319
+      "ms": 396
     },
     {
       "company": "Oura",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 98,
-      "ms": 88
+      "ms": 316
     },
     {
       "company": "PepsiCo",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 55370
+      "ms": 55259
     },
     {
       "company": "PM Recruiting Hub — New Grad",
       "ats": "Community Feed",
       "status": "ok",
       "fetched": 13,
-      "ms": 51
+      "ms": 174
     },
     {
       "company": "PM Recruiting Hub — Product Management",
       "ats": "Community Feed",
       "status": "ok",
       "fetched": 6,
-      "ms": 53
+      "ms": 100
     },
     {
       "company": "PM Recruiting Hub — Product Operations",
       "ats": "Community Feed",
       "status": "ok",
       "fetched": 3,
-      "ms": 46
+      "ms": 120
     },
     {
       "company": "Postman",
@@ -389,207 +389,208 @@
       "status": "error",
       "fetched": 0,
       "error": "404 Not Found: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true",
-      "ms": 2369
+      "ms": 2355
     },
     {
       "company": "Procter & Gamble",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 55456
+      "ms": 54950
     },
     {
       "company": "Ramp",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 178,
-      "ms": 68
+      "ms": 100
     },
     {
       "company": "Reddit",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 170,
-      "ms": 270
+      "ms": 348
     },
     {
       "company": "Replit",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 31,
-      "ms": 21
+      "ms": 20
     },
     {
       "company": "Robinhood",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 218,
-      "ms": 261
+      "ms": 396
     },
     {
       "company": "S&P Global",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 13,
-      "ms": 56492
+      "fetched": 37,
+      "ms": 69444
     },
     {
       "company": "Samsara",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 308,
-      "ms": 381
+      "ms": 492
     },
     {
       "company": "Sierra",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 195,
-      "ms": 77
+      "ms": 108
     },
     {
       "company": "Snowflake",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 399,
-      "ms": 124
+      "ms": 250
     },
     {
       "company": "Spotify",
       "ats": "Lever",
       "status": "ok",
       "fetched": 0,
-      "ms": 308
+      "ms": 274
     },
     {
       "company": "Starbucks",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 56460
+      "ms": 54500
     },
     {
       "company": "Stripe",
       "ats": "Greenhouse",
       "status": "ok",
-      "fetched": 724,
-      "ms": 326
+      "fetched": 721,
+      "ms": 330
     },
     {
       "company": "Target",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 16,
-      "ms": 62969
+      "fetched": 5,
+      "ms": 56548
     },
     {
       "company": "Thomson Reuters",
       "ats": "Workday",
       "status": "ok",
       "fetched": 25,
-      "ms": 61392
+      "ms": 68237
     },
     {
       "company": "Twitch",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 46,
-      "ms": 204
+      "ms": 251
     },
     {
       "company": "Unilever",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 28,
-      "ms": 90875
+      "fetched": 22,
+      "ms": 107769
     },
     {
       "company": "UnitedHealth Group / Optum",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 56140
+      "ms": 54301
     },
     {
       "company": "Vanguard",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 52,
-      "ms": 75924
+      "fetched": 27,
+      "ms": 65401
     },
     {
       "company": "Vanta",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 37,
-      "ms": 23
+      "ms": 50
     },
     {
       "company": "Vercel",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 0,
-      "ms": 139
+      "ms": 11
     },
     {
       "company": "Walmart",
       "ats": "Workday",
       "status": "ok",
       "fetched": 0,
-      "ms": 55448
+      "ms": 54688
     },
     {
       "company": "Warner Bros. Discovery",
       "ats": "Workday",
       "status": "ok",
-      "fetched": 30,
-      "ms": 61094
+      "fetched": 11,
+      "ms": 60373
     },
     {
       "company": "West Monroe",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 2,
-      "ms": 31
+      "ms": 54
     },
     {
       "company": "West Monroe",
       "ats": "Greenhouse",
       "status": "ok",
       "fetched": 76,
-      "ms": 110
+      "ms": 150
     },
     {
       "company": "Zip",
       "ats": "Ashby",
       "status": "ok",
       "fetched": 112,
-      "ms": 48
+      "ms": 79
     }
   ],
   "jobs": [
     {
-      "id": "7df4ef3fcfdcfdf182",
-      "company": "Target",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Lead Data Analyst",
-      "location": "Bangalore,India",
-      "employmentType": "",
-      "postedAt": "2026-12-25T01:20:09.262Z",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Lead-Data-Analyst_R0000475317",
-      "source": "Workday",
-      "category": "Business & Analytics",
+      "id": "64c5bc8f74773948e0",
+      "company": "Kikoff",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Product Operations Specialist",
+      "location": "San Francisco, CA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b07589b20135524ca72be89?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
-        "Priority A"
+        "New Grad",
+        "Other Company"
       ],
-      "matchScore": 83,
+      "matchScore": 84,
       "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
+        "roleFit": 95,
+        "experienceFit": 65,
+        "companyFit": 74,
+        "careerFit": 100,
         "freshness": 100
       },
       "salaryKnown": false,
@@ -600,25 +601,62 @@
       "salaryText": null
     },
     {
-      "id": "975653715067f809dd",
-      "company": "Morgan Stanley",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Business Development Associate",
-      "location": "Palo Alto, California, United States of America",
-      "employmentType": "",
-      "postedAt": "2026-12-25T01:20:08.268Z",
-      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Palo-Alto-California-United-States-of-America/Business-Development-Associate_JR048303",
-      "source": "Workday",
-      "category": "Partnerships & Platforms",
+      "id": "257ae97d2372006fa7",
+      "company": "Outside",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Social Media Strategist - Cycling Specialist",
+      "location": "United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b1b1c828bc4b81ca059f198?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
       "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 78,
+      "tags": [
+        "New Grad",
+        "Remote",
+        "Other Company"
+      ],
+      "matchScore": 81,
       "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
+        "roleFit": 86,
+        "experienceFit": 65,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 100
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "63bb8c1fe536c4c4cb",
+      "company": "Torentify",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Email Marketing Coordinator",
+      "location": "New York, NY, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b2e24612b2cc6cccfe73b3a?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Remote",
+        "Other Company"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 65,
+        "companyFit": 74,
+        "careerFit": 100,
         "freshness": 100
       },
       "salaryKnown": false,
@@ -636,7 +674,7 @@
       "title": "Specialist, Product Management",
       "location": "St. Leonards, Australia",
       "employmentType": "",
-      "postedAt": "2026-12-25T01:19:06.061Z",
+      "postedAt": "2026-12-24T10:25:41.103Z",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/St-Leonards-Australia/Specialist--Product-Management_R-296323",
       "source": "Workday",
       "category": "Product",
@@ -644,13 +682,13 @@
       "tags": [
         "Priority A"
       ],
-      "matchScore": 85,
+      "matchScore": 84,
       "scoreBreakdown": {
         "roleFit": 95,
         "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 88,
-        "freshness": 100
+        "freshness": 90
       },
       "salaryKnown": false,
       "salaryMin": null,
@@ -667,7 +705,7 @@
       "title": "Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece",
       "location": "Athens, Greece",
       "employmentType": "",
-      "postedAt": "2026-12-25T01:19:06.052Z",
+      "postedAt": "2026-12-24T10:25:41.096Z",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1",
       "source": "Workday",
       "category": "Consulting & Transformation",
@@ -677,13 +715,13 @@
         "Internship",
         "Priority A"
       ],
-      "matchScore": 85,
+      "matchScore": 84,
       "scoreBreakdown": {
         "roleFit": 92,
         "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 100,
-        "freshness": 100
+        "freshness": 90
       },
       "salaryKnown": false,
       "salaryMin": null,
@@ -693,118 +731,28 @@
       "salaryText": null
     },
     {
-      "id": "c9e65c0021691b4184",
-      "company": "Johnson & Johnson",
-      "companyTier": "A",
-      "industry": "Healthcare / Pharma",
-      "title": "Product Manager (Temporary – Maternity Leave Cover)",
-      "location": "Zug, Switzerland",
-      "employmentType": "",
-      "postedAt": "2026-12-25T01:18:55.728Z",
-      "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Zug-Switzerland/Product-Manager--Temporary---Maternity-Leave-Cover-_R-117643-1",
-      "source": "Workday",
+      "id": "573f0d265b326dd691",
+      "company": "Tyler Technologies",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Product Analyst - Tax",
+      "location": "Yarmouth, ME, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6ae36f92d45dc30fb7d295ff?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
       "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
-        "Priority A"
+        "New Grad",
+        "Other Company"
       ],
-      "matchScore": 82,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 100
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "579fd68e1ba67c5efb",
-      "company": "Citi",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "AI Experience Design – Client Experience & AI Enablement",
-      "location": "Dallas Texas United States",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:22:08.838Z",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Dallas-Texas-United-States/AI-Experience-Design---Client-Experience---AI-Enablement_261013380",
-      "source": "Workday",
-      "category": "Innovation & AI",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 80,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 65,
-        "companyFit": 82,
-        "careerFit": 62,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "53bf1794d77c7f6399",
-      "company": "Comcast",
-      "companyTier": "A",
-      "industry": "Media / Entertainment",
-      "title": "Sr Analyst, Business Development",
-      "location": "2 Locations",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:22:05.841Z",
-      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Pittsburgh-15-Summit-Park-Dr/Sr-Analyst--Business-Development_R447817-1",
-      "source": "Workday",
-      "category": "Partnerships & Platforms",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "99cfca92fbc41a96f9",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Business Operations & Planning Specialist",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:22:03.097Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Mexico-Mexico-City/Business-Operations---Planning-Specialist_JREQ203993",
-      "source": "Workday",
-      "category": "Strategy & Operations",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 86,
+      "matchScore": 83,
       "scoreBreakdown": {
         "roleFit": 99,
         "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 88,
+        "companyFit": 74,
+        "careerFit": 100,
         "freshness": 90
       },
       "salaryKnown": false,
@@ -815,129 +763,68 @@
       "salaryText": null
     },
     {
-      "id": "53bdd29df7ddf71529",
-      "company": "Mastercard",
-      "companyTier": "A",
-      "industry": "Financial Services / Fintech",
-      "title": "Specialist, Product Management",
-      "location": "Lisbon, Portugal",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:19:08.249Z",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Specialist--Product-Management-2_R-287376",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 84,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "0008b0b734fc6cdd8a",
-      "company": "Johnson & Johnson",
-      "companyTier": "A",
-      "industry": "Healthcare / Pharma",
-      "title": "Technical Product Manager - Clinical",
-      "location": "Raritan, New Jersey, United States of America",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:19:06.498Z",
-      "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Raritan-New-Jersey-United-States-of-America/Technical-Product-Manager---Clinical_R-116106-2",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "7290837f27cdb4d24e",
-      "company": "Johnson & Johnson",
-      "companyTier": "A",
-      "industry": "Healthcare / Pharma",
-      "title": "Product Specialist, Biosurgery - Greater Toronto Area - Johnson & Johnson MedTech, Surgery",
-      "location": "Toronto, Ontario, Canada",
-      "employmentType": "",
-      "postedAt": "2026-12-24T01:19:00.053Z",
-      "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Toronto-Ontario-Canada/Product-Specialist--Biosurgery---Greater-Toronto-Area---Johnson---Johnson-MedTech--Surgery_R-117254",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 84,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "32b83fe6e4ba36abec",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Business Development Representative",
-      "location": "United States of America, Eagan, Minnesota",
-      "employmentType": "Full time",
+      "id": "7bafc35fa73096d536",
+      "company": "Tyler Technologies",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Associate Product Manager",
+      "location": "United States",
+      "employmentType": "New Grad",
       "postedAt": "2026-12-24T00:00:00.000Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Business-Development-Representative_JREQ206746-1",
-      "source": "Workday",
-      "category": "Partnerships & Platforms",
+      "url": "https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
-        "Internship",
-        "Priority A"
+        "New Grad",
+        "Remote",
+        "Other Company"
+      ],
+      "matchScore": 83,
+      "scoreBreakdown": {
+        "roleFit": 99,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "a750d37229a8c3b4cd",
+      "company": "Gartner",
+      "companyTier": "B",
+      "industry": "Consulting",
+      "title": "Product Demo (Portuguese Speaker) - Recent College Grads",
+      "location": "Fort Myers, FL, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b2e1e0e241a73c892d42a44?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad"
       ],
       "matchScore": 84,
       "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 75,
-        "companyFit": 95,
-        "careerFit": 88,
+        "roleFit": 95,
+        "experienceFit": 60,
+        "companyFit": 82,
+        "careerFit": 100,
         "freshness": 90
       },
-      "salaryKnown": true,
-      "salaryMin": 665000,
+      "salaryKnown": false,
+      "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salaryText": "compensation range for this role is $665"
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
     },
     {
       "id": "6c6f3342f59bb0d222",
@@ -1004,6 +891,39 @@
       "salaryText": null
     },
     {
+      "id": "19136a1a101e58ceaa",
+      "company": "MarginEdge",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Product Owner - Payments",
+      "location": "Arlington, VA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b119f682334ce8f253bf7f3?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Remote",
+        "Other Company"
+      ],
+      "matchScore": 82,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "b864de361ea278bbc9",
       "company": "Williams-Sonoma, Inc.",
       "companyTier": "U",
@@ -1024,6 +944,38 @@
       "scoreBreakdown": {
         "roleFit": 95,
         "experienceFit": 65,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "7060f8e05ef170f075",
+      "company": "Crocs, Inc.",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Product Line Coordinator",
+      "location": "Westwood, MA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b105e2d311724ec505f8c3d?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 82,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 60,
         "companyFit": 74,
         "careerFit": 100,
         "freshness": 90
@@ -1206,38 +1158,6 @@
       "employmentType": "Internship",
       "postedAt": "2026-12-24T00:00:00.000Z",
       "url": "https://jobright.ai/jobs/info/6b1d366f4818b9566e31bb6d?utm_campaign=1047&utm_source=git",
-      "source": "Jobright — Product Management Internships",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Internship",
-        "Other Company"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "da7d7a756b6882ec2a",
-      "company": "Hydromenta Systems",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Product Development Intern",
-      "location": "Atlanta, GA, United States",
-      "employmentType": "Internship",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2d3ddcbaa602310700bfd7?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -2326,15 +2246,15 @@
       "salaryText": null
     },
     {
-      "id": "3757f2cfba35840efb",
+      "id": "ac4f22a9f50369c8b9",
       "company": "Deloitte",
       "companyTier": "A",
       "industry": "Consulting",
-      "title": "Project Analyst, Open Source Intelligence Investigations",
-      "location": "El Segundo, CA, United States",
+      "title": "Check out this job at Deloitte, Project Analyst, Open Source Intelligence Investigations",
+      "location": "Atlanta, GA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-24T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2c7f3cb9c5ea21ace0db79?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b2c83f8c59bb841665fe205?utm_campaign=Data%20Analysis&utm_source=1103",
       "source": "Jobright — Data Analysis New Grad",
       "category": "Programs & Projects",
       "experienceBand": "Early Career",
@@ -2358,15 +2278,15 @@
       "salaryText": null
     },
     {
-      "id": "ac4f22a9f50369c8b9",
+      "id": "3757f2cfba35840efb",
       "company": "Deloitte",
       "companyTier": "A",
       "industry": "Consulting",
-      "title": "Check out this job at Deloitte, Project Analyst, Open Source Intelligence Investigations",
-      "location": "Atlanta, GA, United States",
+      "title": "Project Analyst, Open Source Intelligence Investigations",
+      "location": "El Segundo, CA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-24T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2c83f8c59bb841665fe205?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b2c7f3cb9c5ea21ace0db79?utm_campaign=Data%20Analysis&utm_source=1103",
       "source": "Jobright — Data Analysis New Grad",
       "category": "Programs & Projects",
       "experienceBand": "Early Career",
@@ -2582,146 +2502,24 @@
       "salaryText": "base salary range for this role is $183"
     },
     {
-      "id": "56ee84f9754f267175",
+      "id": "3239493ed6af5f02f4",
       "company": "Thomson Reuters",
       "companyTier": "A",
       "industry": "Information / Data",
-      "title": "Legal Engineer, AI Adoption",
+      "title": "Associate Product Manager",
       "location": "Location not listed",
       "employmentType": "",
-      "postedAt": "2026-12-23T01:22:10.993Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/AI-Solutions-Architect_JREQ204513",
-      "source": "Workday",
-      "category": "Innovation & AI",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 83,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 65,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "f9d7489a3e958d838e",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Revenue Operations Analyst",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": "2026-12-23T01:22:10.776Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606",
-      "source": "Workday",
-      "category": "Strategy & Operations",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 84,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "8f0a84ab2b79e805aa",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Customer Success Representative",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": "2026-12-23T01:22:06.452Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Chile-Santiago/Customer-Service-Representative_JREQ205296",
-      "source": "Workday",
-      "category": "Customer & Solutions",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "daf9ce518bbe9a4b59",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Category Analyst",
-      "location": "Malvern, PA",
-      "employmentType": "",
-      "postedAt": "2026-12-23T01:20:15.698Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Category-Analyst_184732",
-      "source": "Workday",
-      "category": "Growth & Marketplace",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 84,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "8fba8211935fba30fa",
-      "company": "Unilever",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Associate Scientist Foods Product Development",
-      "location": "Englewood Cliffs, NJ",
-      "employmentType": "",
-      "postedAt": "2026-12-23T01:20:05.610Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Englewood-Cliffs-NJ/Associate-Scientist-Foods-Product-Development_R-1190523-1",
+      "postedAt": "2026-12-23T10:28:39.548Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Chile-Santiago/Associate-Product-Manager_JREQ206017",
       "source": "Workday",
       "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
         "Priority A"
       ],
-      "matchScore": 84,
+      "matchScore": 85,
       "scoreBreakdown": {
-        "roleFit": 95,
+        "roleFit": 99,
         "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 88,
@@ -2735,25 +2533,25 @@
       "salaryText": null
     },
     {
-      "id": "28312591c21b28e89a",
-      "company": "BlackRock",
+      "id": "99cfca92fbc41a96f9",
+      "company": "Thomson Reuters",
       "companyTier": "A",
-      "industry": "Financial Services / Fintech",
-      "title": "Associate, Forward Deployed Business Analyst",
-      "location": "London, Greater London",
+      "industry": "Information / Data",
+      "title": "Business Operations & Planning Specialist",
+      "location": "Location not listed",
       "employmentType": "",
-      "postedAt": "2026-12-23T01:19:07.442Z",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/London-Greater-London/Associate--Forward-Deployed-Business-Analyst_R266884-1",
+      "postedAt": "2026-12-23T10:28:39.540Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Mexico-Mexico-City/Business-Operations---Planning-Specialist_JREQ203993",
       "source": "Workday",
-      "category": "Business & Analytics",
+      "category": "Strategy & Operations",
       "experienceBand": "Early Career",
       "tags": [
         "Priority A"
       ],
-      "matchScore": 84,
+      "matchScore": 86,
       "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
+        "roleFit": 99,
+        "experienceFit": 60,
         "companyFit": 95,
         "careerFit": 88,
         "freshness": 90
@@ -2766,15 +2564,15 @@
       "salaryText": null
     },
     {
-      "id": "7e8be41c4fd326ddad",
-      "company": "BlackRock",
+      "id": "53bf1794d77c7f6399",
+      "company": "Comcast",
       "companyTier": "A",
-      "industry": "Financial Services / Fintech",
-      "title": "Associate, Private Markets Business Development & Strategy for Latin America",
-      "location": "BG1-Bogota-Savile Building, Calle 84A No. 9 - 65, Bogota",
+      "industry": "Media / Entertainment",
+      "title": "Sr Analyst, Business Development",
+      "location": "2 Locations",
       "employmentType": "",
-      "postedAt": "2026-12-23T01:19:02.985Z",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/BG1-Bogota-Savile-Building-Calle-84A-No-9---65-Bogota/Associate--Private-Markets-Business-Development---Strategy-for-Latin-America_R265931",
+      "postedAt": "2026-12-23T10:28:35.354Z",
+      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Pittsburgh-15-Summit-Park-Dr/Sr-Analyst--Business-Development_R447817-1",
       "source": "Workday",
       "category": "Partnerships & Platforms",
       "experienceBand": "Early Career",
@@ -2797,28 +2595,27 @@
       "salaryText": null
     },
     {
-      "id": "8a83e4112feb02e0cf",
-      "company": "Johnson & Johnson",
+      "id": "28c88fa6445d0a902f",
+      "company": "Thomson Reuters",
       "companyTier": "A",
-      "industry": "Healthcare / Pharma",
-      "title": "Global Product Manager",
-      "location": "Danvers, Massachusetts, United States of America",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Global-Product-Manager_R-111834-1",
+      "industry": "Information / Data",
+      "title": "Product Specialist, Boskage and Thought Leadership",
+      "location": "Location not listed",
+      "employmentType": "",
+      "postedAt": "2026-12-23T10:28:33.018Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Product-Specialist--Boskage-and-Thought-Leadership_JREQ206753",
       "source": "Workday",
       "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
-        "Internship",
         "Priority A"
       ],
-      "matchScore": 92,
+      "matchScore": 84,
       "scoreBreakdown": {
         "roleFit": 95,
-        "experienceFit": 98,
+        "experienceFit": 55,
         "companyFit": 95,
-        "careerFit": 62,
+        "careerFit": 88,
         "freshness": 90
       },
       "salaryKnown": false,
@@ -2859,39 +2656,6 @@
       "salaryCurrency": null,
       "salaryPeriod": null,
       "salaryText": null
-    },
-    {
-      "id": "4125f4a3cc41169a57",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Product Specialist, Boskage and Thought Leadership",
-      "location": "United States of America, New York, New York",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Product-Specialist--Boskage-and-Thought-Leadership_JREQ206753",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Internship",
-        "Priority A"
-      ],
-      "matchScore": 90,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 75,
-        "companyFit": 95,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": true,
-      "salaryMin": 119000,
-      "salaryMax": null,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salaryText": "compensation range for this role is $119"
     },
     {
       "id": "ea983b9f8bcc00a1a1",
@@ -3084,38 +2848,6 @@
       "salaryText": null
     },
     {
-      "id": "573f0d265b326dd691",
-      "company": "Tyler Technologies",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Product Analyst - Tax",
-      "location": "Yarmouth, ME, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ae36f92d45dc30fb7d295ff?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 83,
-      "scoreBreakdown": {
-        "roleFit": 99,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "6ee5370f127f57b476",
       "company": "TikTok",
       "companyTier": "A",
@@ -3277,15 +3009,15 @@
       "salaryText": null
     },
     {
-      "id": "1b92a43f1c9bf87d9d",
+      "id": "1701c2d923b94a5d69",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start",
+      "title": "Product Manager Graduate (Signal and Identity Product) - 2027 Start",
       "location": "San Jose, CA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103",
       "source": "Jobright — Product Management New Grad",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -3309,15 +3041,15 @@
       "salaryText": null
     },
     {
-      "id": "1701c2d923b94a5d69",
+      "id": "1b92a43f1c9bf87d9d",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "Product Manager Graduate (Signal and Identity Product) - 2027 Start",
+      "title": "GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start",
       "location": "San Jose, CA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7?utm_campaign=Product%20Management&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6a96a957246d697dcee00ea7?utm_campaign=Product%20Management&utm_source=1103",
       "source": "Jobright — Product Management New Grad",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -3789,7 +3521,7 @@
       "salaryText": null
     },
     {
-      "id": "e27e0ec5638dc820e3",
+      "id": "ac285d1b79f29f9981",
       "company": "INNIO Group",
       "companyTier": "U",
       "industry": "Other",
@@ -3797,7 +3529,7 @@
       "location": "Waukesha, WI, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2bf2083e6a59afa76ca280?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b2bf115b9c5ea21ace09b69?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -4051,15 +3783,15 @@
       "salaryText": null
     },
     {
-      "id": "6139894d31cd1c9cd6",
+      "id": "7cd40394c16b9ca5e2",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "Creative Product Operations Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - Intern (Global Monetization Product and Technology) - 2027 Start",
+      "title": "AI Product Operations Intern（TikTok-Platform Responsibility-Teen Experiences）- 2027 Summer",
       "location": "San Jose, CA, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6aee38ced20350c7a507ae01?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6a73f26532ebbc14ffb516df?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -4084,15 +3816,15 @@
       "salaryText": null
     },
     {
-      "id": "7cd40394c16b9ca5e2",
+      "id": "6139894d31cd1c9cd6",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "AI Product Operations Intern（TikTok-Platform Responsibility-Teen Experiences）- 2027 Summer",
+      "title": "Creative Product Operations Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - Intern (Global Monetization Product and Technology) - 2027 Start",
       "location": "San Jose, CA, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a73f26532ebbc14ffb516df?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6aee38ced20350c7a507ae01?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -4182,48 +3914,15 @@
       "salaryText": null
     },
     {
-      "id": "158031595132bc7fc0",
+      "id": "ff65e61970cf1ac5d0",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "POI Content Product Manager Intern (TikTok Local Services) - 2027 Start",
+      "title": "Product Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
       "location": "San Jose, CA, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git",
-      "source": "Jobright — Product Management Internships",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Internship",
-        "Priority A"
-      ],
-      "matchScore": 86,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "0ed687c859018d3c0e",
-      "company": "TikTok",
-      "companyTier": "A",
-      "industry": "Tech / Consumer",
-      "title": "AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2027 Start",
-      "location": "San Jose, CA, United States",
-      "employmentType": "Internship",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b12417ccb4e76ecee63ec68?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b27ca1bb389ac6326ac7c62?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -4314,15 +4013,48 @@
       "salaryText": null
     },
     {
-      "id": "ff65e61970cf1ac5d0",
+      "id": "158031595132bc7fc0",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
-      "title": "Product Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+      "title": "POI Content Product Manager Intern (TikTok Local Services) - 2027 Start",
       "location": "San Jose, CA, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b27ca1bb389ac6326ac7c62?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git",
+      "source": "Jobright — Product Management Internships",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Internship",
+        "Priority A"
+      ],
+      "matchScore": 86,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 60,
+        "companyFit": 95,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "0ed687c859018d3c0e",
+      "company": "TikTok",
+      "companyTier": "A",
+      "industry": "Tech / Consumer",
+      "title": "AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2027 Start",
+      "location": "San Jose, CA, United States",
+      "employmentType": "Internship",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b12417ccb4e76ecee63ec68?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -4401,39 +4133,6 @@
       "scoreBreakdown": {
         "roleFit": 95,
         "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "a8a0b0c591ddbbbdb1",
-      "company": "TikTok",
-      "companyTier": "A",
-      "industry": "Tech / Consumer",
-      "title": "Product Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
-      "location": "San Francisco, CA, United States",
-      "employmentType": "Internship",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b27ca198c05d77f4126c071?utm_campaign=1047&utm_source=git",
-      "source": "Jobright — Product Management Internships",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Internship",
-        "Priority A"
-      ],
-      "matchScore": 89,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 70,
         "companyFit": 95,
         "careerFit": 100,
         "freshness": 90
@@ -4533,6 +4232,39 @@
       "scoreBreakdown": {
         "roleFit": 95,
         "experienceFit": 65,
+        "companyFit": 95,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "a8a0b0c591ddbbbdb1",
+      "company": "TikTok",
+      "companyTier": "A",
+      "industry": "Tech / Consumer",
+      "title": "Product Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+      "location": "San Francisco, CA, United States",
+      "employmentType": "Internship",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b27ca198c05d77f4126c071?utm_campaign=1047&utm_source=git",
+      "source": "Jobright — Product Management Internships",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Internship",
+        "Priority A"
+      ],
+      "matchScore": 89,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 70,
         "companyFit": 95,
         "careerFit": 100,
         "freshness": 90
@@ -4841,15 +4573,15 @@
       "salaryText": null
     },
     {
-      "id": "9676bd43ec335111c6",
+      "id": "41f55c14d7e3c219bc",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
       "title": "Gaming Event and Content Operations Project Intern (TikTok Product-Gaming) - 2027 Start",
-      "location": "Los Angeles, United States",
+      "location": "Los Angeles, CA, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b124161ceef8eadd2d73ad3?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b12211e085aa0770a9328d4?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -4874,15 +4606,15 @@
       "salaryText": null
     },
     {
-      "id": "41f55c14d7e3c219bc",
+      "id": "9676bd43ec335111c6",
       "company": "TikTok",
       "companyTier": "A",
       "industry": "Tech / Consumer",
       "title": "Gaming Event and Content Operations Project Intern (TikTok Product-Gaming) - 2027 Start",
-      "location": "Los Angeles, CA, United States",
+      "location": "Los Angeles, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b12211e085aa0770a9328d4?utm_campaign=1047&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b124161ceef8eadd2d73ad3?utm_campaign=1047&utm_source=git",
       "source": "Jobright — Product Management Internships",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -5426,15 +5158,15 @@
       "salaryText": null
     },
     {
-      "id": "dab107da51f2236e26",
+      "id": "bacec0ca7f5834bd72",
       "company": "HM Revenue & Customs",
       "companyTier": "U",
       "industry": "Other",
       "title": "Business Analyst",
-      "location": "Edinburgh, Scotland, United Kingdom",
+      "location": "Telford, England, United Kingdom",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103",
       "source": "Jobright — Business Analyst New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -5458,15 +5190,15 @@
       "salaryText": null
     },
     {
-      "id": "bacec0ca7f5834bd72",
+      "id": "dab107da51f2236e26",
       "company": "HM Revenue & Customs",
       "companyTier": "U",
       "industry": "Other",
       "title": "Business Analyst",
-      "location": "Telford, England, United Kingdom",
+      "location": "Edinburgh, Scotland, United Kingdom",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2c10c87906d2159fe48670?utm_campaign=Business%20Analyst&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b2c10bf8933287d37337510?utm_campaign=Business%20Analyst&utm_source=1103",
       "source": "Jobright — Business Analyst New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -6490,6 +6222,134 @@
       "salaryText": null
     },
     {
+      "id": "304db06f68fabdeb0d",
+      "company": "Travel + Leisure Co.",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "In House Marketing Coordinator - Kihei",
+      "location": "Kihei, Hawaii, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6aa3c16a4233a2201a2b363f?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "706097760d6935d41c",
+      "company": "Travel + Leisure Co.",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "In-House Marketing Coordinator",
+      "location": "Angels Camp, CA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b1c65d575a7562d0085cc7d?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "cf23c70592cb9fbda3",
+      "company": "Travel + Leisure Co.",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "In-House Marketing Coordinator",
+      "location": "Windsor, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b1c65ee959ce4f699bfb4dc?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "303f2237748827d313",
+      "company": "Travel + Leisure Co.",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "In-House Marketing Coordinator",
+      "location": "San Francisco, California, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b1c65df2e69ff207dfbb821?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "fcff10cddbfb10fb5e",
       "company": "Travel + Leisure Co.",
       "companyTier": "U",
@@ -6499,70 +6359,6 @@
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://jobright.ai/jobs/info/6b21ea081622c669628ff72d?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "0476007d8c7471854e",
-      "company": "Travel + Leisure Co.",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "In-House Marketing Coordinator",
-      "location": "Margaritaville Lake Tahoe, United States of America",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6afcd9d0d163750294927951?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "bf3afa8537bb2514ae",
-      "company": "Travel + Leisure Co.",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "In-House Marketing Coordinator",
-      "location": "Napa, California, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c65d7959ce4f699bfb4d4?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -6650,15 +6446,15 @@
       "salaryText": null
     },
     {
-      "id": "304db06f68fabdeb0d",
+      "id": "bf3afa8537bb2514ae",
       "company": "Travel + Leisure Co.",
       "companyTier": "U",
       "industry": "Other",
-      "title": "In House Marketing Coordinator - Kihei",
-      "location": "Kihei, Hawaii, United States",
+      "title": "In-House Marketing Coordinator",
+      "location": "Napa, California, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6aa3c16a4233a2201a2b363f?utm_campaign=Marketing&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b1c65d7959ce4f699bfb4d4?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -6682,15 +6478,15 @@
       "salaryText": null
     },
     {
-      "id": "2ec9c2447e19f7334a",
+      "id": "0476007d8c7471854e",
       "company": "Travel + Leisure Co.",
       "companyTier": "U",
       "industry": "Other",
-      "title": "In House Marketing Coordinator - Sands of Kahana",
-      "location": "Sands of Kahana, Hawaii, United States",
+      "title": "In-House Marketing Coordinator",
+      "location": "Margaritaville Lake Tahoe, United States of America",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b17246ede7588c096cb036b?utm_campaign=Marketing&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6afcd9d0d163750294927951?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -6746,79 +6542,15 @@
       "salaryText": null
     },
     {
-      "id": "b3943ee83b7d985fec",
+      "id": "2ec9c2447e19f7334a",
       "company": "Travel + Leisure Co.",
       "companyTier": "U",
       "industry": "Other",
-      "title": "In-House Marketing Coordinator",
-      "location": "San Francisco, California, United States",
+      "title": "In House Marketing Coordinator - Sands of Kahana",
+      "location": "Sands of Kahana, Hawaii, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c65d44818b9566e319ea2?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "706097760d6935d41c",
-      "company": "Travel + Leisure Co.",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "In-House Marketing Coordinator",
-      "location": "Angels Camp, CA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c65d575a7562d0085cc7d?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "cf23c70592cb9fbda3",
-      "company": "Travel + Leisure Co.",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "In-House Marketing Coordinator",
-      "location": "Windsor, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c65ee959ce4f699bfb4dc?utm_campaign=Marketing&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b17246ede7588c096cb036b?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -7226,38 +6958,6 @@
       "salaryText": null
     },
     {
-      "id": "b0e2ec76c2f1e4eb7a",
-      "company": "LeadingIT",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Marketing Coordinator",
-      "location": "Naperville, IL, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b215360f16ddea9fb4bd8e8?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "78a207a855dd548118",
       "company": "LeadingIT",
       "companyTier": "U",
@@ -7322,15 +7022,15 @@
       "salaryText": null
     },
     {
-      "id": "7cf68d7893a0c7d5ca",
+      "id": "b0e2ec76c2f1e4eb7a",
       "company": "LeadingIT",
       "companyTier": "U",
       "industry": "Other",
-      "title": "Digital Marketing Coordinator",
+      "title": "Marketing Coordinator",
       "location": "Naperville, IL, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b21536c232bf49fe2e7078d?utm_campaign=Marketing&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b215360f16ddea9fb4bd8e8?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -7338,10 +7038,10 @@
         "New Grad",
         "Other Company"
       ],
-      "matchScore": 80,
+      "matchScore": 79,
       "scoreBreakdown": {
         "roleFit": 86,
-        "experienceFit": 65,
+        "experienceFit": 60,
         "companyFit": 74,
         "careerFit": 100,
         "freshness": 90
@@ -7395,6 +7095,38 @@
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://jobright.ai/jobs/info/6b2153673313803f2057bf8b?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 80,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 65,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "7cf68d7893a0c7d5ca",
+      "company": "LeadingIT",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Digital Marketing Coordinator",
+      "location": "Naperville, IL, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b21536c232bf49fe2e7078d?utm_campaign=Marketing&utm_source=1103",
       "source": "Jobright — Marketing New Grad",
       "category": "GTM & Commercial",
       "experienceBand": "Early Career",
@@ -7835,6 +7567,38 @@
       "salaryText": null
     },
     {
+      "id": "f48c3c5bb596c21f1e",
+      "company": "DHL Supply Chain",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Business Data Analyst I",
+      "location": "Huntsville, AL, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6af4f1a3cbd2ee75d155ea2b?utm_campaign=Data%20Analysis&utm_source=1103",
+      "source": "Jobright — Data Analysis New Grad",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "1cf8fd2f4993a17164",
       "company": "DHL Supply Chain",
       "companyTier": "U",
@@ -7844,102 +7608,6 @@
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://jobright.ai/jobs/info/6af4f17d3a9a26aee70a2061?utm_campaign=Data%20Analysis&utm_source=1103",
-      "source": "Jobright — Data Analysis New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "630aeb8afc10642b52",
-      "company": "DHL Supply Chain",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Business Data Analyst I",
-      "location": "Olive Branch, MS, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b249ecde9b6ffdcf7686b2c?utm_campaign=Data%20Analysis&utm_source=1103",
-      "source": "Jobright — Data Analysis New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "40349c69578407bf81",
-      "company": "DHL Supply Chain",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Business Data Analyst I",
-      "location": "Newville, PA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b0ab1c4aaf0c31c7c971fe2?utm_campaign=Data%20Analysis&utm_source=1103",
-      "source": "Jobright — Data Analysis New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 90
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "22c0d67a3bafd5e848",
-      "company": "DHL Supply Chain",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Business Data Analyst I",
-      "location": "Huntsville, AL, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b24bb72223dfd79e6a2c39d?utm_campaign=Data%20Analysis&utm_source=1103",
       "source": "Jobright — Data Analysis New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -7995,15 +7663,15 @@
       "salaryText": null
     },
     {
-      "id": "076884a91e74591be4",
+      "id": "630aeb8afc10642b52",
       "company": "DHL Supply Chain",
       "companyTier": "U",
       "industry": "Other",
       "title": "Business Data Analyst I",
-      "location": "Kansas City, MO, United States",
+      "location": "Olive Branch, MS, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b249ec286593024807362b1?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b249ecde9b6ffdcf7686b2c?utm_campaign=Data%20Analysis&utm_source=1103",
       "source": "Jobright — Data Analysis New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -8027,7 +7695,7 @@
       "salaryText": null
     },
     {
-      "id": "4a3cd080fc61f5a377",
+      "id": "41b6a9ec0a060977e6",
       "company": "DHL Supply Chain",
       "companyTier": "U",
       "industry": "Other",
@@ -8035,7 +7703,71 @@
       "location": "Newnan, GA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-23T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b005f1146419e65476b3720?utm_campaign=Data%20Analysis&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b256456b389ac6326ac05f6?utm_campaign=Data%20Analysis&utm_source=1103",
+      "source": "Jobright — Data Analysis New Grad",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "40349c69578407bf81",
+      "company": "DHL Supply Chain",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Business Data Analyst I",
+      "location": "Newville, PA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b0ab1c4aaf0c31c7c971fe2?utm_campaign=Data%20Analysis&utm_source=1103",
+      "source": "Jobright — Data Analysis New Grad",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 90
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "076884a91e74591be4",
+      "company": "DHL Supply Chain",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Business Data Analyst I",
+      "location": "Kansas City, MO, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b249ec286593024807362b1?utm_campaign=Data%20Analysis&utm_source=1103",
       "source": "Jobright — Data Analysis New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -8186,24 +7918,24 @@
       "salaryText": "salary range for this role is $120"
     },
     {
-      "id": "fd5b7ed2da4edad0a5",
-      "company": "Unilever",
+      "id": "8f0a84ab2b79e805aa",
+      "company": "Thomson Reuters",
       "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Regional Data Analyst",
-      "location": "Poznan, Poland",
+      "industry": "Information / Data",
+      "title": "Customer Success Representative",
+      "location": "Location not listed",
       "employmentType": "",
-      "postedAt": "2026-12-22T01:20:14.765Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Poznan-Poland/Regional-Data-Analyst_R-1193017",
+      "postedAt": "2026-12-22T10:28:41.717Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Chile-Santiago/Customer-Service-Representative_JREQ205296",
       "source": "Workday",
-      "category": "Business & Analytics",
+      "category": "Customer & Solutions",
       "experienceBand": "Early Career",
       "tags": [
         "Priority A"
       ],
-      "matchScore": 81,
+      "matchScore": 78,
       "scoreBreakdown": {
-        "roleFit": 91,
+        "roleFit": 82,
         "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 88,
@@ -8217,24 +7949,26 @@
       "salaryText": null
     },
     {
-      "id": "bdbadb2cf07b3e99a7",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Investment Product Manager, Direct Indexing",
-      "location": "Malvern, PA",
+      "id": "d3f36656b11604cc2e",
+      "company": "Thomson Reuters",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "Product Manager, Content & Editorial",
+      "location": "Location not listed",
       "employmentType": "",
-      "postedAt": "2026-12-22T01:20:06.711Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Investment-Product-Manager--Direct-Indexing_183588",
+      "postedAt": "2026-12-22T10:28:37.361Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Product-Manager--Content---Editorial_JREQ206556",
       "source": "Workday",
       "category": "Product",
       "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 77,
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 80,
       "scoreBreakdown": {
         "roleFit": 95,
         "experienceFit": 55,
-        "companyFit": 82,
+        "companyFit": 95,
         "careerFit": 62,
         "freshness": 78
       },
@@ -8246,24 +7980,57 @@
       "salaryText": null
     },
     {
-      "id": "46ebee6958a204c1a6",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Business Controls & Solutions Analyst",
-      "location": "Malvern, PA",
+      "id": "56ee84f9754f267175",
+      "company": "Thomson Reuters",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "Legal Engineer, AI Adoption",
+      "location": "Location not listed",
       "employmentType": "",
-      "postedAt": "2026-12-22T01:20:00.099Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Business-Controls---Solutions-Analyst_184414-1",
+      "postedAt": "2026-12-22T10:28:37.352Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/AI-Solutions-Architect_JREQ204513",
       "source": "Workday",
-      "category": "Customer & Solutions",
+      "category": "Innovation & AI",
       "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 75,
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 81,
       "scoreBreakdown": {
-        "roleFit": 82,
+        "roleFit": 92,
+        "experienceFit": 65,
+        "companyFit": 95,
+        "careerFit": 62,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "f9d7489a3e958d838e",
+      "company": "Thomson Reuters",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "Revenue Operations Analyst",
+      "location": "Location not listed",
+      "employmentType": "",
+      "postedAt": "2026-12-22T10:28:35.202Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606",
+      "source": "Workday",
+      "category": "Strategy & Operations",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 83,
+      "scoreBreakdown": {
+        "roleFit": 95,
         "experienceFit": 55,
-        "companyFit": 82,
+        "companyFit": 95,
         "careerFit": 88,
         "freshness": 78
       },
@@ -8275,14 +8042,14 @@
       "salaryText": null
     },
     {
-      "id": "cead4299992085162b",
+      "id": "05ac5987d0d3d16545",
       "company": "BlackRock",
       "companyTier": "A",
       "industry": "Financial Services / Fintech",
       "title": "Associate, Product Manager II - SMA Solutions",
-      "location": "San Francisco, CA; Sausalito, CA",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-22T00:00:00.000Z",
+      "location": "2 Locations",
+      "employmentType": "",
+      "postedAt": "2026-12-22T10:25:45.476Z",
       "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/Associate--Product-Manager-II---SMA-Solutions_R267509",
       "source": "Workday",
       "category": "Product",
@@ -8290,42 +8057,104 @@
       "tags": [
         "Priority A"
       ],
-      "matchScore": 93,
+      "matchScore": 83,
       "scoreBreakdown": {
         "roleFit": 95,
-        "experienceFit": 95,
+        "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 88,
         "freshness": 78
       },
-      "salaryKnown": true,
-      "salaryMin": 132000,
+      "salaryKnown": false,
+      "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salaryText": "salary range for this position is USD$132"
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
     },
     {
-      "id": "7a68efec3916da815e",
-      "company": "Morgan Stanley",
-      "companyTier": "B",
+      "id": "7e8be41c4fd326ddad",
+      "company": "BlackRock",
+      "companyTier": "A",
       "industry": "Financial Services / Fintech",
-      "title": "Client Success Associate",
-      "location": "Calgary, Canada",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-22T00:00:00.000Z",
-      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Calgary-Canada/Client-Service-Associate_JR042918",
+      "title": "Associate, Private Markets Business Development & Strategy for Latin America",
+      "location": "BG1-Bogota-Savile Building, Calle 84A No. 9 - 65, Bogota",
+      "employmentType": "",
+      "postedAt": "2026-12-22T10:25:45.443Z",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/BG1-Bogota-Savile-Building-Calle-84A-No-9---65-Bogota/Associate--Private-Markets-Business-Development---Strategy-for-Latin-America_R265931",
       "source": "Workday",
-      "category": "Customer & Solutions",
+      "category": "Partnerships & Platforms",
       "experienceBand": "Early Career",
       "tags": [
-        "Internship"
+        "Priority A"
       ],
-      "matchScore": 80,
+      "matchScore": 78,
       "scoreBreakdown": {
         "roleFit": 82,
-        "experienceFit": 75,
-        "companyFit": 82,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "067428e1bc9c102192",
+      "company": "Mastercard",
+      "companyTier": "A",
+      "industry": "Financial Services / Fintech",
+      "title": "Specialist, Product Management",
+      "location": "Lisbon, Portugal",
+      "employmentType": "",
+      "postedAt": "2026-12-22T10:25:43.293Z",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Specialist--Product-Management_R-296199",
+      "source": "Workday",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 83,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "28312591c21b28e89a",
+      "company": "BlackRock",
+      "companyTier": "A",
+      "industry": "Financial Services / Fintech",
+      "title": "Associate, Forward Deployed Business Analyst",
+      "location": "London, Greater London",
+      "employmentType": "",
+      "postedAt": "2026-12-22T10:25:41.106Z",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/London-Greater-London/Associate--Forward-Deployed-Business-Analyst_R266884-1",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 83,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 95,
         "careerFit": 88,
         "freshness": 78
       },
@@ -9277,7 +9106,7 @@
       "salaryText": null
     },
     {
-      "id": "552ece738c0662592e",
+      "id": "93baa08a80c1a9ca35",
       "company": "BMO",
       "companyTier": "U",
       "industry": "Other",
@@ -9285,7 +9114,7 @@
       "location": "Toronto, ON, Canada",
       "employmentType": "Internship",
       "postedAt": "2026-12-22T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b093d8a3d18096f48ced58d?utm_campaign=1067&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b2b11940f76006e96e0ec80?utm_campaign=1067&utm_source=git",
       "source": "Jobright — Business Analyst Internships",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -10913,27 +10742,25 @@
       "salaryText": "base salary and on target incentive pay) for this role is $115"
     },
     {
-      "id": "15a4e1d7ce3ea5e588",
-      "company": "Nike",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Senior, Apparel Product Development, Data Validation & Readiness (2 Years Fixed-Term Contract)",
-      "location": "South, Singapore, Singapore",
+      "id": "0b8cee6a99431b70e3",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Business Analytics Analyst",
+      "location": "Gurugram Haryana India",
       "employmentType": "",
-      "postedAt": "2026-12-21T01:22:04.938Z",
-      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/South-Singapore-Singapore/Senior--Apparel-Product-Development--Data-Validation---Readiness--2-Years-Fixed-Term-Contract-_R-99126",
+      "postedAt": "2026-12-21T10:28:41.207Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Business-Analytics-Analyst_261013520-1",
       "source": "Workday",
-      "category": "Product",
+      "category": "Business & Analytics",
       "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
+      "tags": [],
       "matchScore": 80,
       "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 82,
+        "careerFit": 88,
         "freshness": 78
       },
       "salaryKnown": false,
@@ -10944,27 +10771,87 @@
       "salaryText": null
     },
     {
-      "id": "3c239f92083c5b28c0",
-      "company": "Nike",
+      "id": "a3ae6f19e93df7b9f0",
+      "company": "Comcast",
       "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Senior, Apparel Product Development, Process Documentation & Learning (2 Years Fixed-Term Contract)",
-      "location": "South, Singapore, Singapore",
+      "industry": "Media / Entertainment",
+      "title": "Lead Data Analyst, Business Intelligence-Xumo",
+      "location": "2 Locations",
       "employmentType": "",
-      "postedAt": "2026-12-21T01:22:04.926Z",
-      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/South-Singapore-Singapore/Senior--Apparel-Product-Development--Process-Documentation---Learning--2-Years-Fixed-Term-Contract-_R-99128",
+      "postedAt": "2026-12-21T10:28:37.572Z",
+      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Lead-Data-Analyst--Business-Intelligence-Xumo_R448207",
       "source": "Workday",
-      "category": "Product",
+      "category": "Business & Analytics",
       "experienceBand": "Early Career",
       "tags": [
         "Priority A"
       ],
-      "matchScore": 80,
+      "matchScore": 81,
       "scoreBreakdown": {
-        "roleFit": 95,
+        "roleFit": 91,
         "experienceFit": 55,
         "companyFit": 95,
-        "careerFit": 62,
+        "careerFit": 88,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "fd5b7ed2da4edad0a5",
+      "company": "Unilever",
+      "companyTier": "A",
+      "industry": "Consumer / Retail",
+      "title": "Regional Data Analyst",
+      "location": "Poznan, Poland",
+      "employmentType": "",
+      "postedAt": "2026-12-21T10:27:21.000Z",
+      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Poznan-Poland/Regional-Data-Analyst_R-1193017",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "46ebee6958a204c1a6",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Business Controls & Solutions Analyst",
+      "location": "Malvern, PA",
+      "employmentType": "",
+      "postedAt": "2026-12-21T10:26:37.876Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Business-Controls---Solutions-Analyst_184414-1",
+      "source": "Workday",
+      "category": "Customer & Solutions",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 75,
+      "scoreBreakdown": {
+        "roleFit": 82,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
         "freshness": 78
       },
       "salaryKnown": false,
@@ -11070,7 +10957,7 @@
       "salaryText": null
     },
     {
-      "id": "f8a12988fa28abcc8f",
+      "id": "ce044dcf0a5e524bc8",
       "company": "Spencer's",
       "companyTier": "U",
       "industry": "Other",
@@ -11078,7 +10965,7 @@
       "location": "Egg Harbor Township, NJ, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-21T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b227583714c4b0694cebf29?utm_campaign=Product%20Management&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd?utm_campaign=Product%20Management&utm_source=1103",
       "source": "Jobright — Product Management New Grad",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -11102,7 +10989,7 @@
       "salaryText": null
     },
     {
-      "id": "ce044dcf0a5e524bc8",
+      "id": "f8a12988fa28abcc8f",
       "company": "Spencer's",
       "companyTier": "U",
       "industry": "Other",
@@ -11110,7 +10997,7 @@
       "location": "Egg Harbor Township, NJ, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-21T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd?utm_campaign=Product%20Management&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6b227583714c4b0694cebf29?utm_campaign=Product%20Management&utm_source=1103",
       "source": "Jobright — Product Management New Grad",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -11646,7 +11533,7 @@
       "salaryText": null
     },
     {
-      "id": "9f7b5ec1603e79084f",
+      "id": "1e4b18e29da96a925b",
       "company": "3HORIZONS",
       "companyTier": "U",
       "industry": "Other",
@@ -11654,7 +11541,7 @@
       "location": "London, England, United Kingdom",
       "employmentType": "New Grad",
       "postedAt": "2026-12-21T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ae3695beab1f96730973c50?utm_campaign=Business%20Analyst&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6ae36a6ed45dc30fb7d293af?utm_campaign=Business%20Analyst&utm_source=1103",
       "source": "Jobright — Business Analyst New Grad",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -12800,27 +12687,27 @@
       "salaryText": null
     },
     {
-      "id": "4e744b7afd55679ca3",
-      "company": "S&P Global",
+      "id": "15a4e1d7ce3ea5e588",
+      "company": "Nike",
       "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Product Consultant, Channels CX",
-      "location": "PH - MANILA AYALA TOWER ONE",
+      "industry": "Consumer / Retail",
+      "title": "Senior, Apparel Product Development, Data Validation & Readiness (2 Years Fixed-Term Contract)",
+      "location": "South, Singapore, Singapore",
       "employmentType": "",
-      "postedAt": "2026-12-20T01:21:48.503Z",
-      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/PH---MANILA-AYALA-TOWER-ONE/Product-Consultant--Channels-CX_333703-1",
+      "postedAt": "2026-12-20T10:29:13.331Z",
+      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/South-Singapore-Singapore/Senior--Apparel-Product-Development--Data-Validation---Readiness--2-Years-Fixed-Term-Contract-_R-99126",
       "source": "Workday",
-      "category": "Consulting & Transformation",
+      "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
         "Priority A"
       ],
-      "matchScore": 82,
+      "matchScore": 80,
       "scoreBreakdown": {
-        "roleFit": 92,
+        "roleFit": 95,
         "experienceFit": 55,
         "companyFit": 95,
-        "careerFit": 88,
+        "careerFit": 62,
         "freshness": 78
       },
       "salaryKnown": false,
@@ -12914,6 +12801,38 @@
       "matchScore": 82,
       "scoreBreakdown": {
         "roleFit": 99,
+        "experienceFit": 60,
+        "companyFit": 74,
+        "careerFit": 100,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "d2ed449fb3245f796d",
+      "company": "Altice USA",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Assoc Product Manager B2B",
+      "location": "Bethpage, NY, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-20T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac?utm_campaign=Product%20Management&utm_source=1103",
+      "source": "Jobright — Product Management New Grad",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 95,
         "experienceFit": 60,
         "companyFit": 74,
         "careerFit": 100,
@@ -13154,15 +13073,15 @@
       "salaryText": null
     },
     {
-      "id": "91792f5c6133031e86",
+      "id": "6247b7cb9b895d56be",
       "company": "Veeva Systems",
       "companyTier": "U",
       "industry": "Healthcare / Pharma / Medtech",
       "title": "Associate Consultant - Entry-Level Clinical Data Technology Consulting",
-      "location": "London, England, United Kingdom",
+      "location": "Madison, WI, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-20T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ad260a2810010ec72f57b25?utm_campaign=Consultant&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6ad260aef04335fc70ed52bc?utm_campaign=Consultant&utm_source=1103",
       "source": "Jobright — Consultant New Grad",
       "category": "Consulting & Transformation",
       "experienceBand": "Early Career",
@@ -13187,15 +13106,15 @@
       "salaryText": null
     },
     {
-      "id": "8c53abf780b1b13ed9",
+      "id": "91792f5c6133031e86",
       "company": "Veeva Systems",
       "companyTier": "U",
       "industry": "Healthcare / Pharma / Medtech",
       "title": "Associate Consultant - Entry-Level Clinical Data Technology Consulting",
-      "location": "Boston, MA, United States",
+      "location": "London, England, United Kingdom",
       "employmentType": "New Grad",
       "postedAt": "2026-12-20T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ad260b6810010ec72f57b2c?utm_campaign=Consultant&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6ad260a2810010ec72f57b25?utm_campaign=Consultant&utm_source=1103",
       "source": "Jobright — Consultant New Grad",
       "category": "Consulting & Transformation",
       "experienceBand": "Early Career",
@@ -13253,15 +13172,15 @@
       "salaryText": null
     },
     {
-      "id": "6247b7cb9b895d56be",
+      "id": "8c53abf780b1b13ed9",
       "company": "Veeva Systems",
       "companyTier": "U",
       "industry": "Healthcare / Pharma / Medtech",
       "title": "Associate Consultant - Entry-Level Clinical Data Technology Consulting",
-      "location": "Madison, WI, United States",
+      "location": "Boston, MA, United States",
       "employmentType": "New Grad",
       "postedAt": "2026-12-20T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ad260aef04335fc70ed52bc?utm_campaign=Consultant&utm_source=1103",
+      "url": "https://jobright.ai/jobs/info/6ad260b6810010ec72f57b2c?utm_campaign=Consultant&utm_source=1103",
       "source": "Jobright — Consultant New Grad",
       "category": "Consulting & Transformation",
       "experienceBand": "Early Career",
@@ -13402,6 +13321,38 @@
         "roleFit": 86,
         "experienceFit": 60,
         "companyFit": 82,
+        "careerFit": 100,
+        "freshness": 78
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "3956c1f3c7806e5a8a",
+      "company": "Applied Materials",
+      "companyTier": "U",
+      "industry": "Other",
+      "title": "Product Marketing New College Grad - Masters Degree (Santa Clara, CA)",
+      "location": "Santa Clara, CA, United States",
+      "employmentType": "New Grad",
+      "postedAt": "2026-12-20T00:00:00.000Z",
+      "url": "https://jobright.ai/jobs/info/6af649f4f10ae27369e18977?utm_campaign=Marketing&utm_source=1103",
+      "source": "Jobright — Marketing New Grad",
+      "category": "GTM & Commercial",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Other Company"
+      ],
+      "matchScore": 78,
+      "scoreBreakdown": {
+        "roleFit": 86,
+        "experienceFit": 60,
+        "companyFit": 74,
         "careerFit": 100,
         "freshness": 78
       },
@@ -13670,68 +13621,6 @@
       "salaryText": null
     },
     {
-      "id": "27fad3e6364d9e5ae1",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Legal Engineer, AI Adoption - Government",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": "2026-12-19T01:22:08.610Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Legal-Engineer--AI-Adoption---Government_JREQ205948",
-      "source": "Workday",
-      "category": "Innovation & AI",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 65,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 78
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "3b7ce9ee75265d27f4",
-      "company": "Thomson Reuters",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Product Specialist",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": "2026-12-19T01:22:07.495Z",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Product-Specialist_JREQ206688",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 83,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 78
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "a493cc867200965712",
       "company": "Oura",
       "companyTier": "U",
@@ -13766,15 +13655,15 @@
       "salaryText": null
     },
     {
-      "id": "85f128fc8811747e0d",
+      "id": "2e615b47e848429e04",
       "company": "Cloudflare",
       "companyTier": "U",
       "industry": "Tech / SaaS",
       "title": "Intern Program Manager (12 month contract)",
       "location": "Hybrid",
       "employmentType": "",
-      "postedAt": "2026-12-18T20:01:42-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+      "postedAt": "2026-12-18T20:01:22-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
       "source": "Greenhouse",
       "category": "Programs & Projects",
       "experienceBand": "Early Career",
@@ -14472,6 +14361,100 @@
       "salaryText": null
     },
     {
+      "id": "27fad3e6364d9e5ae1",
+      "company": "Thomson Reuters",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "Legal Engineer, AI Adoption - Government",
+      "location": "Location not listed",
+      "employmentType": "",
+      "postedAt": "2026-12-18T10:28:43.904Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Legal-Engineer--AI-Adoption---Government_JREQ205948",
+      "source": "Workday",
+      "category": "Innovation & AI",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 80,
+      "scoreBreakdown": {
+        "roleFit": 92,
+        "experienceFit": 65,
+        "companyFit": 95,
+        "careerFit": 62,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "3b7ce9ee75265d27f4",
+      "company": "Thomson Reuters",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "Product Specialist",
+      "location": "Location not listed",
+      "employmentType": "",
+      "postedAt": "2026-12-18T10:28:43.894Z",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Product-Specialist_JREQ206688",
+      "source": "Workday",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "3a0b90f023d23bb035",
+      "company": "S&P Global",
+      "companyTier": "A",
+      "industry": "Information / Data",
+      "title": "2027 CREDit Program Analyst - Madrid",
+      "location": "Madrid, ES",
+      "employmentType": "",
+      "postedAt": "2026-12-18T10:28:22.197Z",
+      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Madrid-ES/XMLNAME-2027-CREDit-Program-Analyst---EMEA_332400-1",
+      "source": "Workday",
+      "category": "Programs & Projects",
+      "experienceBand": "Early Career",
+      "tags": [
+        "New Grad",
+        "Priority A"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 87,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 100,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "6536d1a12a32140312",
       "company": "Airbnb",
       "companyTier": "A",
@@ -14488,105 +14471,12 @@
         "Internship",
         "Priority A"
       ],
-      "matchScore": 91,
+      "matchScore": 90,
       "scoreBreakdown": {
         "roleFit": 99,
         "experienceFit": 95,
         "companyFit": 95,
         "careerFit": 62,
-        "freshness": 78
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "5ba5269c55f2034892",
-      "company": "Unilever",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Customer Operations - Supply Chain Lead",
-      "location": "Budapest, Hungary",
-      "employmentType": "",
-      "postedAt": "2026-12-18T01:20:08.679Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Budapest-Hungary/Customer-Operations---Supply-Chain-Lead_R-1191765-1",
-      "source": "Workday",
-      "category": "Customer & Solutions",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 75,
-      "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "595a7601d569f2ef72",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "College to Corporate IT Internship - Technical Product Manager",
-      "location": "3 Locations",
-      "employmentType": "",
-      "postedAt": "2026-12-18T01:20:07.955Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Internship"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "10862d8b0cbcf6078a",
-      "company": "Unilever",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Assistant Product Manager",
-      "location": "Taipei",
-      "employmentType": "",
-      "postedAt": "2026-12-18T01:20:02.645Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Taipei/Assistant-Product-Manager_R-1190366-2",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
         "freshness": 62
       },
       "salaryKnown": false,
@@ -14790,199 +14680,6 @@
       "salaryText": null
     },
     {
-      "id": "a33d3f5e805ebb3854",
-      "company": "Pulsar Products",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Associate Product Manager, Retail and Cruise Merchandise",
-      "location": "Cleveland, OH, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2547cf14df4cb6e63c311d?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 82,
-      "scoreBreakdown": {
-        "roleFit": 99,
-        "experienceFit": 65,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "29231d4aeb812d88cd",
-      "company": "Guidehouse",
-      "companyTier": "B",
-      "industry": "Consulting",
-      "title": "Financial Management Transformation Developer",
-      "location": "Huntsville, AL, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6ab2948a30340229a322e2bc?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Remote"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 82,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "756af8266bf90793a0",
-      "company": "BILL",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Product Manager - Onboarding",
-      "location": "United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6aebf3d689bbcb14aa1d18ed?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Remote",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "a0760c3d06a7b6a0ae",
-      "company": "Commure",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Product Enablement Specialist",
-      "location": "Lehi, UT, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b24d3aec828c070f4aa1379?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 83,
-      "scoreBreakdown": {
-        "roleFit": 99,
-        "experienceFit": 70,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "b2a4c4500971bf7380",
-      "company": "S&P Global",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Product Analyst, Fixed Income Pricing",
-      "location": "New York, NY, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b24db6be8ca036cd78e9e6b?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Priority A"
-      ],
-      "matchScore": 85,
-      "scoreBreakdown": {
-        "roleFit": 99,
-        "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "ef38a65e59cbbad144",
-      "company": "Kiss Beauty Group",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Product Data Management Specialist",
-      "location": "Port Washington, NY, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a982434def18223c854da0e?utm_campaign=Product%20Management&utm_source=1103",
-      "source": "Jobright — Product Management New Grad",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "031c386c4cf9787a36",
       "company": "Procter & Gamble",
       "companyTier": "A",
@@ -15047,166 +14744,6 @@
       "salaryText": null
     },
     {
-      "id": "6faf693ce67a3daf49",
-      "company": "CGI",
-      "companyTier": "C",
-      "industry": "Consulting",
-      "title": "Business Analyst",
-      "location": "Arlington, VA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b183229b018f2dbc216b9ee?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source": "Jobright — Business Analyst New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 70,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "61862ce7d18b581cef",
-      "company": "Fluor Corporation",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Project Business Analyst I",
-      "location": "Greenville, SC, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2564508c05d77f412647be?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source": "Jobright — Business Analyst New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "82bd0026b57be39b36",
-      "company": "Daiichi Sankyo",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Global Business Process Transformation",
-      "location": "Basking Ridge, NJ, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b255bd38adab3bec56085e8?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source": "Jobright — Business Analyst New Grad",
-      "category": "Consulting & Transformation",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "718143eeab669185cf",
-      "company": "Willow Processing",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Business Analyst",
-      "location": "United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2551c0095adb9185283f3d?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source": "Jobright — Business Analyst New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Remote",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "39d17dd56b1737f09b",
-      "company": "General Dynamics Information Technology",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Business Process Analyst",
-      "location": "Washington, DC, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b24be4c79cb96bfd8bf47e9?utm_campaign=Business%20Analyst&utm_source=1103",
-      "source": "Jobright — Business Analyst New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "72cd024fde09d57c59",
       "company": "The Church of Jesus Christ of Latter-day Saints",
       "companyTier": "U",
@@ -15239,15 +14776,15 @@
       "salaryText": null
     },
     {
-      "id": "5bd33974b3cc4f3498",
+      "id": "a8ea5e57dec18436f8",
       "company": "CGI",
       "companyTier": "C",
       "industry": "Consulting",
       "title": "Business Analyst Intern – Summer Internship Program",
-      "location": "New York, NY, United States",
+      "location": "New Brunswick, NJ, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git",
       "source": "Jobright — Business Analyst Internships",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -15270,15 +14807,15 @@
       "salaryText": null
     },
     {
-      "id": "a8ea5e57dec18436f8",
+      "id": "5bd33974b3cc4f3498",
       "company": "CGI",
       "companyTier": "C",
       "industry": "Consulting",
       "title": "Business Analyst Intern – Summer Internship Program",
-      "location": "New Brunswick, NJ, United States",
+      "location": "New York, NY, United States",
       "employmentType": "Internship",
       "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b1c5efabe37db81c2bc7da5?utm_campaign=1067&utm_source=git",
+      "url": "https://jobright.ai/jobs/info/6b1c5f0af37a0e9d31bf73a1?utm_campaign=1067&utm_source=git",
       "source": "Jobright — Business Analyst Internships",
       "category": "Business & Analytics",
       "experienceBand": "Early Career",
@@ -15611,39 +15148,6 @@
         "roleFit": 92,
         "experienceFit": 60,
         "companyFit": 95,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "00a5b7b190bddf4cfc",
-      "company": "Plante Moran",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "2027 Business Analytics Consulting Intern",
-      "location": "Denver, Colorado, United States",
-      "employmentType": "Internship",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a9704f8d13b4819f39de872?utm_campaign=1063&utm_source=git",
-      "source": "Jobright — Consultant Internships",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Internship",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 65,
-        "companyFit": 74,
         "careerFit": 100,
         "freshness": 62
       },
@@ -16168,362 +15672,6 @@
       "salaryText": null
     },
     {
-      "id": "d2fc74a2c28c5eeadf",
-      "company": "Renewal by Andersen",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Direct Marketing Associate - SW Florida",
-      "location": "Fort Myers, FL, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b11a50a2334ce8f253c05f0?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "2664aeba1d02cf0425",
-      "company": "The University of Texas at Austin",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Administrative and Marketing Associate, Tillerson International Engineering Education in Cockrell School of Engineering",
-      "location": "UT Main Campus, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b25540c095adb9185283fd5?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Internship",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "c0f0d045ea29067f85",
-      "company": "Chainalysis Government Solutions",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Marketing Operations & Event Coordinator",
-      "location": "United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b255e8d8adab3bec5608730?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Remote",
-        "Other Company"
-      ],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 65,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "19ecc87e197264735b",
-      "company": "Fernstone (YC F25)",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Founding Growth & Operations Analyst",
-      "location": "New York, NY, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b255cde095adb918528434a?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "Strategy & Operations",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "a3fd96c620c46c2a75",
-      "company": "Tithe.ly",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Marketing Coordinator",
-      "location": "Nashville, TN, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2558918c05d77f4126402e?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Remote",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "230ebad5b2c7f89b64",
-      "company": "Mumsnet",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Audience Development Executive",
-      "location": "London, England, United Kingdom",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b255755b389ac6326abfe17?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 65,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "805204e1d6ec07a8e8",
-      "company": "HoYoverse",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Brand Marketing Specialist - Genshin Impact (Entry-level)",
-      "location": "Los Angeles, CA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b24d70aef63d04a8aec89f0?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Entry Level",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "18d406808eb5b2dd5c",
-      "company": "Live Nation Entertainment",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Partnership Marketing Coordinator, Warped Tour",
-      "location": "Calabasas, CA, USA",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6a4b5fe66189f64e437eec7f?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "b30f59dc1fded30471",
-      "company": "Houlihan Lokey",
-      "companyTier": "U",
-      "industry": "Financial Services / Fintech",
-      "title": "Marketing Operations Coordinator",
-      "location": "San Francisco, CA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6aed04d73a3fa7f03ea8b464?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 65,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "98f7c9b0d612d0144a",
-      "company": "99 Ranch Market",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Customer Experience & Social Media Coordinator",
-      "location": "San Jose, CA, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b25eced8c05d77f412687f1?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 70,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "34e8d9e75f4a430909",
-      "company": "99 Ranch Market",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Customer Experience & Social Media Coordinator",
-      "location": "Jersey City, NJ, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b25ee378c05d77f412688d9?utm_campaign=Marketing&utm_source=1103",
-      "source": "Jobright — Marketing New Grad",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 79,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 70,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "019b131eb3666049f0",
       "company": "Ipsos in US",
       "companyTier": "U",
@@ -16736,70 +15884,6 @@
       "matchScore": 78,
       "scoreBreakdown": {
         "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "77e817e3ea732ae2e5",
-      "company": "UK Ministry of Defence",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "DBS Military Management Information Data Analyst",
-      "location": "Gosport, England, United Kingdom",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b256c09095adb9185284ce2?utm_campaign=Data%20Analysis&utm_source=1103",
-      "source": "Jobright — Data Analysis New Grad",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 74,
-        "careerFit": 100,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "f9fae9219adae87632",
-      "company": "University of Chicago",
-      "companyTier": "U",
-      "industry": "Other",
-      "title": "Research Analyst, Neurological Surgery",
-      "location": "Chicago, IL, United States",
-      "employmentType": "New Grad",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://jobright.ai/jobs/info/6b2558e48adab3bec560846b?utm_campaign=Data%20Analysis&utm_source=1103",
-      "source": "Jobright — Data Analysis New Grad",
-      "category": "Research & Insights",
-      "experienceBand": "Early Career",
-      "tags": [
-        "New Grad",
-        "Other Company"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 85,
         "experienceFit": 60,
         "companyFit": 74,
         "careerFit": 100,
@@ -17103,64 +16187,6 @@
       "salaryText": null
     },
     {
-      "id": "cac857bb86997b077c",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Data Analyst, Specialist",
-      "location": "3 Locations",
-      "employmentType": "",
-      "postedAt": "2026-12-17T01:20:22.271Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Data-Analyst--Specialist_183649",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "ec84254b0b2fb73f84",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Cyber Threat Management Analyst, Specialist - Secure AI Enablement",
-      "location": "Hyderabad, India",
-      "employmentType": "",
-      "postedAt": "2026-12-17T01:20:08.964Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Cyber-Threat-Management-Analyst--Specialist---Secure-AI-Enablement_182499",
-      "source": "Workday",
-      "category": "Innovation & AI",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 80,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 65,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "bdb591e9cb69735a4a",
       "company": "Airbnb",
       "companyTier": "A",
@@ -17194,6 +16220,37 @@
       "salaryText": null
     },
     {
+      "id": "5b5920cf0eda7633cf",
+      "company": "Warner Bros. Discovery",
+      "companyTier": "A",
+      "industry": "Media / Entertainment",
+      "title": "Client Solutions Coordinator",
+      "location": "Mexico City, Paseo de las Palmas No.425-701",
+      "employmentType": "",
+      "postedAt": "2026-12-16T10:25:47.355Z",
+      "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/Mexico-City-Paseo-de-las-Palmas-No425-701/Client-Solutions-Coordinator_R000110274",
+      "source": "Workday",
+      "category": "Customer & Solutions",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 82,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "30cf3abc24d7824db8",
       "company": "Harvey",
       "companyTier": "U",
@@ -17216,66 +16273,6 @@
         "experienceFit": 80,
         "companyFit": 74,
         "careerFit": 79,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "4bad3f19f42482412b",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Client Operations Analyst",
-      "location": "Malvern, PA",
-      "employmentType": "",
-      "postedAt": "2026-12-16T01:20:15.459Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Client-Operations-Analyst_184615",
-      "source": "Workday",
-      "category": "Strategy & Operations",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "4ae4b4e65921204075",
-      "company": "Morgan Stanley",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "HR Technology Risk Program Analyst",
-      "location": "Glasgow, United Kingdom",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Glasgow-United-Kingdom/HR-Technology-Risk-Program-Analyst_PT-JR047640",
-      "source": "Workday",
-      "category": "Programs & Projects",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Internship"
-      ],
-      "matchScore": 81,
-      "scoreBreakdown": {
-        "roleFit": 87,
-        "experienceFit": 75,
-        "companyFit": 82,
-        "careerFit": 88,
         "freshness": 62
       },
       "salaryKnown": false,
@@ -17570,68 +16567,6 @@
       "salaryText": "COMPENSATION $108"
     },
     {
-      "id": "190eb05b3a37d8b697",
-      "company": "Unilever",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Category Strategy Advisor, Walmart",
-      "location": "Rogers, AR",
-      "employmentType": "",
-      "postedAt": "2026-12-15T01:20:08.676Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Rogers-AR/Category-Strategy-Advisor--Walmart_R-1189295",
-      "source": "Workday",
-      "category": "Growth & Marketplace",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 84,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "d4779d8f501c38cf81",
-      "company": "Unilever",
-      "companyTier": "A",
-      "industry": "Consumer / Retail",
-      "title": "Product Manager",
-      "location": "Hong Kong, Hong Kong",
-      "employmentType": "",
-      "postedAt": "2026-12-15T01:20:02.575Z",
-      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Hong-Kong-Hong-Kong/Product-Manager_R-1191450-1",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 62
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "1c4fd9eca31c0954d2",
       "company": "Harvey",
       "companyTier": "U",
@@ -17760,36 +16695,97 @@
       "salaryText": null
     },
     {
-      "id": "b2ec7f173b86342690",
+      "id": "7c36fe349e1a416796",
       "company": "Comcast",
       "companyTier": "A",
       "industry": "Media / Entertainment",
       "title": "Product Manager, Cybersecurity",
-      "location": "PA - Philadelphia, 1701 John F Kennedy Blvd; CO - Denver, 8000 E Iliff Ave; GA - Atlanta, 2605 Circle 75 Pkwy SE; TX - Plano, 7900 Windrose Avenue 8th Floor",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-14T00:00:00.000Z",
+      "location": "4 Locations",
+      "employmentType": "",
+      "postedAt": "2026-12-14T10:28:37.592Z",
       "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Product-Manager--Cybersecurity_R447292-1",
       "source": "Workday",
       "category": "Product",
       "experienceBand": "Early Career",
       "tags": [
-        "Internship",
         "Priority A"
       ],
-      "matchScore": 89,
+      "matchScore": 78,
       "scoreBreakdown": {
         "roleFit": 95,
-        "experienceFit": 98,
+        "experienceFit": 55,
         "companyFit": 95,
         "careerFit": 62,
         "freshness": 62
       },
-      "salaryKnown": true,
-      "salaryMin": 145000,
+      "salaryKnown": false,
+      "salaryMin": null,
       "salaryMax": null,
-      "salaryCurrency": "USD",
-      "salaryPeriod": "annual",
-      "salaryText": "Compensation This job can be performed in Colorado with a Pay Range of $145"
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "190eb05b3a37d8b697",
+      "company": "Unilever",
+      "companyTier": "A",
+      "industry": "Consumer / Retail",
+      "title": "Category Strategy Advisor, Walmart",
+      "location": "Rogers, AR",
+      "employmentType": "",
+      "postedAt": "2026-12-14T10:27:10.007Z",
+      "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Rogers-AR/Category-Strategy-Advisor--Walmart_R-1189295",
+      "source": "Workday",
+      "category": "Growth & Marketplace",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 77,
+      "scoreBreakdown": {
+        "roleFit": 84,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "db5ccd1896006093f5",
+      "company": "BlackRock",
+      "companyTier": "A",
+      "industry": "Financial Services / Fintech",
+      "title": "Associate, Product Manager",
+      "location": "2 Locations",
+      "employmentType": "",
+      "postedAt": "2026-12-14T10:25:47.652Z",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Edinburgh-Scotland/Associate--Product-Manager_R267433",
+      "source": "Workday",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 62
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
     },
     {
       "id": "1390ada22ba77665f9",
@@ -17988,37 +16984,6 @@
       "salaryText": null
     },
     {
-      "id": "a54a9dc0edc6467647",
-      "company": "S&P Global",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Business Analyst II - Salesforce",
-      "location": "Hyderabad, Telangana",
-      "employmentType": "",
-      "postedAt": "2026-12-11T01:21:50.687Z",
-      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Business-Analyst-II---Salesforce_333265-1",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 80,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 88,
-        "freshness": 48
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "a542db7d37d842626a",
       "company": "1Password",
       "companyTier": "U",
@@ -18138,37 +17103,6 @@
         "experienceFit": 75,
         "companyFit": 74,
         "careerFit": 88,
-        "freshness": 48
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "370affe823632bd8ef",
-      "company": "Fidelity International",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Product Owner",
-      "location": "Dublin Office",
-      "employmentType": "Full time",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Dublin-Office/Product-Owner_J70833",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Internship"
-      ],
-      "matchScore": 83,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 90,
-        "companyFit": 82,
-        "careerFit": 62,
         "freshness": 48
       },
       "salaryKnown": false,
@@ -18811,35 +17745,6 @@
       "salaryText": null
     },
     {
-      "id": "c8a28c541305dcf0c2",
-      "company": "Citi",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Business Analyst - Planning and Coordination (UAE Nationals Only) - DUBAI",
-      "location": "Dubai United Arab Emirates",
-      "employmentType": "",
-      "postedAt": "2026-12-08T01:22:28.831Z",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Dubai-United-Arab-Emirates/Business-Analyst---Planning-and-Coordination--UAE-Nationals-Only----DUBAI_26952365",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 60,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 48
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "210a92b87f31d8db00",
       "company": "Cloudflare",
       "companyTier": "U",
@@ -19285,35 +18190,6 @@
       "salaryText": null
     },
     {
-      "id": "92ce8e1719d673868d",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "AI Enablement Specialist (Office of General Counsel)",
-      "location": "3 Locations",
-      "employmentType": "",
-      "postedAt": "2026-12-02T01:20:02.260Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/AI-Enablement-Specialist--Office-of-General-Counsel-_183996",
-      "source": "Workday",
-      "category": "Innovation & AI",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 78,
-      "scoreBreakdown": {
-        "roleFit": 92,
-        "experienceFit": 65,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 48
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
       "id": "fc88899ed63cb1edd5",
       "company": "Notion",
       "companyTier": "A",
@@ -19442,6 +18318,35 @@
       "salaryText": null
     },
     {
+      "id": "92ce8e1719d673868d",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "AI Enablement Specialist (Office of General Counsel)",
+      "location": "3 Locations",
+      "employmentType": "",
+      "postedAt": "2026-12-01T10:26:46.529Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/AI-Enablement-Specialist--Office-of-General-Counsel-_183996",
+      "source": "Workday",
+      "category": "Innovation & AI",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 78,
+      "scoreBreakdown": {
+        "roleFit": 92,
+        "experienceFit": 65,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 48
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "802cbd2e6ae9c16acf",
       "company": "Cloudflare",
       "companyTier": "U",
@@ -19526,35 +18431,6 @@
         "experienceFit": 70,
         "companyFit": 82,
         "careerFit": 62,
-        "freshness": 48
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "92045072d379054641",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Process Improvement Analyst, Specialist (Agile Coach)",
-      "location": "Hyderabad, India",
-      "employmentType": "",
-      "postedAt": "2026-11-28T01:20:13.532Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Process-Improvement-Analyst--Specialist--Agile-Coach-_182528",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 77,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 60,
-        "companyFit": 82,
-        "careerFit": 88,
         "freshness": 48
       },
       "salaryKnown": false,
@@ -19929,13 +18805,13 @@
         "Remote",
         "Other Company"
       ],
-      "matchScore": 76,
+      "matchScore": 75,
       "scoreBreakdown": {
         "roleFit": 82,
         "experienceFit": 75,
         "companyFit": 74,
         "careerFit": 88,
-        "freshness": 48
+        "freshness": 35
       },
       "salaryKnown": false,
       "salaryMin": null,
@@ -20169,6 +19045,298 @@
       "salaryText": "annual salary of $179"
     },
     {
+      "id": "1de8c360a1c0d78db0",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Sr Business Analyst - Officer",
+      "location": "Taguig  Philippines",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:28:45.586Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Taguig--Philippines/Sr-Business-Analyst---Officer_26991642",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "9517d02510fd7c848a",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Business Analytics Int Analyst",
+      "location": "Gurgaon Haryana India",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:28:45.533Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Business-Analytics-Int-Analyst_26930859",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "75e963be798cb3a439",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Technology Lead Business Analyst",
+      "location": "Mississauga Ontario Canada",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:28:43.382Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Technology-Lead-Business-Analyst_25832820",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "9c4c4c9ae72ae4e14b",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Business Analyst",
+      "location": "DLF CYBERCITY 12B",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:28:39.050Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/DLF-CYBERCITY-12B/IT-Business-Analyst_25929082",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "42c05eba0142d928c8",
+      "company": "Citi",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Business Analytics Analyst",
+      "location": "Bangalore Karnataka India",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:28:39.027Z",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Bangalore-Karnataka-India/Business-Analytics-Analyst_26930295",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 60,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "b3367b0a47f630f802",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Strategic Initiatives & Partnerships Analyst",
+      "location": "Malvern, PA",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:26:48.703Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Strategic-Initiatives---Partnerships-Analyst_183115-1",
+      "source": "Workday",
+      "category": "Strategy & Operations",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 76,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "4957a1fc499f15d377",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Strategic Initiatives & Partnerships Lead",
+      "location": "Malvern, PA",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:26:48.683Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Strategic-Initiatives---Partnerships-Lead_183114-1",
+      "source": "Workday",
+      "category": "Strategy & Operations",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 73,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 62,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "c2855892770e737ae4",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Technology Leadership Program – Data Analyst - PA",
+      "location": "Malvern, PA",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:26:40.055Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Data---Analytics--Analyst----PA_180088-1",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 74,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "859507c6efccbaa106",
+      "company": "Vanguard",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Technology Leadership Program – Data Analyst - NC",
+      "location": "Charlotte, NC",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:26:40.028Z",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Data---Analytics--Analyst----NC_180091-1",
+      "source": "Workday",
+      "category": "Business & Analytics",
+      "experienceBand": "Early Career",
+      "tags": [],
+      "matchScore": 74,
+      "scoreBreakdown": {
+        "roleFit": 91,
+        "experienceFit": 55,
+        "companyFit": 82,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "2d791f1b2be5bc2233",
+      "company": "BlackRock",
+      "companyTier": "A",
+      "industry": "Financial Services / Fintech",
+      "title": "Web Analytics Associate – Digital Product, Data & AI (Fixed Term)",
+      "location": "BU3-Budapest-GTC White House, Vaci ut 47, District XIII, Budapest",
+      "employmentType": "",
+      "postedAt": "2026-11-24T10:25:49.812Z",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/BU3-Budapest-GTC-White-House-Vaci-ut-47-District-XIII-Budapest/Analytics-Associate---Digital-Product--Data---AI--Fixed-Term-_R267151",
+      "source": "Workday",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Priority A"
+      ],
+      "matchScore": 81,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 65,
+        "companyFit": 95,
+        "careerFit": 88,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
       "id": "ca88a38ef496d0edb2",
       "company": "Databricks",
       "companyTier": "A",
@@ -20222,360 +19390,6 @@
         "experienceFit": 75,
         "companyFit": 74,
         "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "4a51be6c522cbb10c0",
-      "company": "Citi",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Market Research Lead Analyst - C13 - NEW YORK-Hybrid",
-      "location": "2 Locations",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:22:15.453Z",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Market-Research-Lead-Analyst---C13---NEW-YORK-Hybrid_24794239",
-      "source": "Workday",
-      "category": "Research & Insights",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 73,
-      "scoreBreakdown": {
-        "roleFit": 85,
-        "experienceFit": 60,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "772abcb31effe22651",
-      "company": "Citi",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Treasury Data Solutions Analyst - AVP/C12",
-      "location": "Tampa Florida United States",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:22:13.161Z",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Treasury-Data-Solutions-Analyst---AVP-C12_24809126",
-      "source": "Workday",
-      "category": "Customer & Solutions",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 71,
-      "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "5f105e401c0576a301",
-      "company": "Citi",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "ROHQ - FRSS - Financial Solutions Analyst 2 (Officer/C10)",
-      "location": "Taguig  Philippines",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:22:10.968Z",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Taguig--Philippines/ROHQ---FRSS---Financial-Solutions-Analyst-2--Officer-C10-_24790413",
-      "source": "Workday",
-      "category": "Customer & Solutions",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 71,
-      "scoreBreakdown": {
-        "roleFit": 82,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "0410820c65c21359fd",
-      "company": "S&P Global",
-      "companyTier": "A",
-      "industry": "Information / Data",
-      "title": "Product Manager",
-      "location": "2 Locations",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:21:52.842Z",
-      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Cambridge-MA/Product-Manager_332919-1",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "c2855892770e737ae4",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Technology Leadership Program – Data Analyst - PA",
-      "location": "Malvern, PA",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:24.220Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Data---Analytics--Analyst----PA_180088-1",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 74,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "859507c6efccbaa106",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Technology Leadership Program – Data Analyst - NC",
-      "location": "Charlotte, NC",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:23.283Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Data---Analytics--Analyst----NC_180091-1",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 74,
-      "scoreBreakdown": {
-        "roleFit": 91,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "4957a1fc499f15d377",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Strategic Initiatives & Partnerships Lead",
-      "location": "Malvern, PA",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:13.275Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Strategic-Initiatives---Partnerships-Lead_183114-1",
-      "source": "Workday",
-      "category": "Strategy & Operations",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 73,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 62,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "8583d8fc4772138868",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Technical Product Manager, Specialist",
-      "location": "3 Locations",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:04.507Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technical-Product-Manager--Specialist_181890",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "68074380253caf918a",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Technical Product Manager, Investment Book of Record (IBOR), Specialist",
-      "location": "Malvern, PA",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:04.430Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technical-Product-Manager--Investment-Book-of-Record--IBOR---Specialist_180871-1",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "17d0695140914ff78a",
-      "company": "Vanguard",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Digital Product Manager, Advisor Experience",
-      "location": "2 Locations",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:20:02.201Z",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Digital-Product-Manager--Advisor-Experience_183752-1",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "2cb153e03e672aa20b",
-      "company": "Warner Bros. Discovery",
-      "companyTier": "A",
-      "industry": "Media / Entertainment",
-      "title": "Advanced Product Manager",
-      "location": "2 Locations",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:19:05.772Z",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/Remote-Utah/Advanced-Product-Manager_R000107473",
-      "source": "Workday",
-      "category": "Product",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 95,
-        "careerFit": 62,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "ca693fe4ca0c03b15b",
-      "company": "Warner Bros. Discovery",
-      "companyTier": "A",
-      "industry": "Media / Entertainment",
-      "title": "WBDJ - Social & Digital Marketing, HBO Max",
-      "location": "Tokyo - Toranomon Hills Station Tower",
-      "employmentType": "",
-      "postedAt": "2026-11-24T01:19:01.158Z",
-      "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/Tokyo---Toranomon-Hills-Station-Tower/Social---Digital-Marketing--Lead-Manager-Senior-Manager-level-_R000107491",
-      "source": "Workday",
-      "category": "GTM & Commercial",
-      "experienceBand": "Early Career",
-      "tags": [
-        "Priority A"
-      ],
-      "matchScore": 74,
-      "scoreBreakdown": {
-        "roleFit": 86,
-        "experienceFit": 60,
-        "companyFit": 95,
-        "careerFit": 62,
         "freshness": 35
       },
       "salaryKnown": false,
@@ -21177,6 +19991,37 @@
         "roleFit": 95,
         "experienceFit": 80,
         "companyFit": 95,
+        "careerFit": 62,
+        "freshness": 35
+      },
+      "salaryKnown": false,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": null,
+      "salaryPeriod": null,
+      "salaryText": null
+    },
+    {
+      "id": "9268929a7eaa54c80f",
+      "company": "Fidelity International",
+      "companyTier": "B",
+      "industry": "Financial Services / Fintech",
+      "title": "Product Owner - Fixed Income",
+      "location": "Hong Kong Office New; Cannon Street Office; Gurgaon Office; FIL Bengaluru Office",
+      "employmentType": "Full time",
+      "postedAt": "2026-11-18T00:00:00.000Z",
+      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Hong-Kong-Office-New/Product-Owner---Fixed-Income_J70844",
+      "source": "Workday",
+      "category": "Product",
+      "experienceBand": "Early Career",
+      "tags": [
+        "Internship"
+      ],
+      "matchScore": 79,
+      "scoreBreakdown": {
+        "roleFit": 95,
+        "experienceFit": 80,
+        "companyFit": 82,
         "careerFit": 62,
         "freshness": 35
       },
@@ -28824,15 +27669,15 @@
       "salaryText": null
     },
     {
-      "id": "b8b499b7d3d40151a2",
+      "id": "0273e74e067fd5a010",
       "company": "Fidelity International",
       "companyTier": "B",
       "industry": "Financial Services / Fintech",
-      "title": "Product Owner - Fixed Income",
+      "title": "Product Owner",
       "location": "Location not listed",
       "employmentType": "",
       "postedAt": null,
-      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Hong-Kong-Office-New/Product-Owner---Fixed-Income_J70844",
+      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Dublin-Office/Product-Owner_J70833",
       "source": "Workday",
       "category": "Product",
       "experienceBand": "Early Career",
@@ -28843,35 +27688,6 @@
         "experienceFit": 55,
         "companyFit": 82,
         "careerFit": 62,
-        "freshness": 35
-      },
-      "salaryKnown": false,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "salaryText": null
-    },
-    {
-      "id": "4e2f9f47beed572ba9",
-      "company": "Fidelity International",
-      "companyTier": "B",
-      "industry": "Financial Services / Fintech",
-      "title": "Business Analyst",
-      "location": "Location not listed",
-      "employmentType": "",
-      "postedAt": null,
-      "url": "https://fil.wd3.myworkdayjobs.com/001/job/FIL-Bengaluru-Office/Business-Analyst_J71519",
-      "source": "Workday",
-      "category": "Business & Analytics",
-      "experienceBand": "Early Career",
-      "tags": [],
-      "matchScore": 76,
-      "scoreBreakdown": {
-        "roleFit": 95,
-        "experienceFit": 55,
-        "companyFit": 82,
-        "careerFit": 88,
         "freshness": 35
       },
       "salaryKnown": false,
